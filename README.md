@@ -29,6 +29,12 @@ MAKEFUN_OUTPUT_DIR=/tmp/one-packet-out python3 main.py
 cat /tmp/one-packet-out/entry.txt
 ```
 
+To validate the sentence against the gate without writing anything:
+
+```sh
+python3 main.py --check
+```
+
 No dependencies beyond the Python 3 standard library.
 
 ## License
